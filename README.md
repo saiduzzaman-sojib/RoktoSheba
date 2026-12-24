@@ -11,13 +11,13 @@ A free, bilingual (Bangla and English) blood donor app for Bangladesh.
 ![Firebase](https://img.shields.io/badge/Firebase-555555?style=flat-square&logo=firebase&logoColor=white)
 ![Platform](https://img.shields.io/badge/Android-555555?style=flat-square&logo=android&logoColor=white)
 
-[Download](https://github.com/saiduzzaman-sojib/RoktoSheba/releases/latest) &nbsp;|&nbsp; [Features](#features) &nbsp;|&nbsp; [Screenshots](#screenshots) &nbsp;|&nbsp; [Getting started](#getting-started)
+[Download](https://github.com/saiduzzaman-sojib/RoktoSheba/releases/latest) &nbsp;|&nbsp; [Presentation](#presentation) &nbsp;|&nbsp; [Features](#features) &nbsp;|&nbsp; [Screenshots](#screenshots) &nbsp;|&nbsp; [Getting started](#getting-started)
 
 <br>
 
-<img src="docs/screenshots/light-home.png" alt="Home" width="210">&nbsp;&nbsp;
-<img src="docs/screenshots/light-request.png" alt="Request blood" width="210">&nbsp;&nbsp;
-<img src="docs/screenshots/dark-home.png" alt="Home, dark mode" width="210">
+<img src="docs/screenshots/light-home.png" alt="Home" width="31%">
+<img src="docs/screenshots/light-request.png" alt="Request blood" width="31%">
+<img src="docs/screenshots/dark-home.png" alt="Home, dark mode" width="31%">
 
 </div>
 
@@ -30,6 +30,16 @@ In an emergency, finding the right blood group quickly is the hard part. Roktosh
 The app runs entirely on the Firebase Spark (free) plan, with no Cloud Functions, Storage or billing.
 
 > Roktosheba is not a blood bank and gives general information only. It does not replace medical advice, and the final decision to donate is always made by the hospital or blood bank. In an emergency, call 999.
+
+## Presentation
+
+<div align="center">
+
+<a href="https://canva.link/xisdbxawkyld0qy"><b>Watch the animated project presentation on Canva</b></a>
+
+The slides cover the problem, the solution, the app tour, features, implementation, progress and a demo video.
+
+</div>
 
 ## Features
 
@@ -49,36 +59,16 @@ The app runs entirely on the Firebase Spark (free) plan, with no Cloud Functions
 
 ## Screenshots
 
-**Light**
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/light-login.png" width="170"><br><sub>Login</sub></td>
-    <td align="center"><img src="docs/screenshots/light-terms.png" width="170"><br><sub>Terms and Privacy</sub></td>
-    <td align="center"><img src="docs/screenshots/light-home.png" width="170"><br><sub>Home</sub></td>
-    <td align="center"><img src="docs/screenshots/light-request.png" width="170"><br><sub>Request blood</sub></td>
-    <td align="center"><img src="docs/screenshots/light-profile.png" width="170"><br><sub>Profile</sub></td>
-  </tr>
-</table>
-
-**Dark**
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/dark-home.png" width="170"><br><sub>Home</sub></td>
-    <td align="center"><img src="docs/screenshots/dark-request.png" width="170"><br><sub>Request blood</sub></td>
-    <td align="center"><img src="docs/screenshots/dark-camps.png" width="170"><br><sub>Donation camps</sub></td>
-  </tr>
-</table>
-
-**Bangla**
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/bn-home.png" width="170"><br><sub>Home</sub></td>
-    <td align="center"><img src="docs/screenshots/bn-profile.png" width="170"><br><sub>Profile</sub></td>
-  </tr>
-</table>
+<p align="center">
+<img src="docs/screenshots/light-login.png" alt="Login" width="31%">
+<img src="docs/screenshots/dark-request.png" alt="Request blood, dark" width="31%">
+<img src="docs/screenshots/dark-camps.png" alt="Donation camps" width="31%">
+</p>
+<p align="center">
+<img src="docs/screenshots/light-profile.png" alt="Profile" width="31%">
+<img src="docs/screenshots/bn-home.png" alt="Home in Bangla" width="31%">
+<img src="docs/screenshots/bn-profile.png" alt="Profile in Bangla" width="31%">
+</p>
 
 ## Tech stack
 
